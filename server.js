@@ -26,6 +26,7 @@ app.get('/', (req, res) => {
   <div style="text-align:center">
     <div class="badge">${APP_ENV.toUpperCase()} ENVIRONMENT</div>
     <h1>Hello, Vibe Coder! ✌️</h1>
+    <p>selamat datang para coder <p>
     <button onclick="document.body.classList.toggle('dark')">Dark Mode 🌙</button>
   </div>
 </body>
